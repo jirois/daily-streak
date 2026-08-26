@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../model/goal.dart';
-import '../theme/app-theme.dart';
+import '../theme/app_theme.dart';
 
 /// One row of the Friends Leaderboard: avatar initial, name, a progress
 /// bar, and a percentage. The current user's own row gets a green tint

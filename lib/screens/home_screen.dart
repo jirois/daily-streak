@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../model/goal.dart';
-import '../theme/app-theme.dart';
+import '../theme/app_theme.dart';
 import '../widgets/day_progress_grid.dart';
 
 /// The "Daily Streak" screen from screenshot 3 — this is the app's

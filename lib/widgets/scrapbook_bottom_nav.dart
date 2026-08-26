@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../theme/app-theme.dart';
+import '../theme/app_theme.dart';
 
 /// The bottom nav bar seen in all three screenshots: Home / Stats / Profile,
 /// with the active tab rendered as a filled green pill (not just a tinted

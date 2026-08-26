@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../model/goal.dart';
-import '../theme/app-theme.dart';
+import '../theme/app_theme.dart';
 import '../widgets/leaderboard_tile.dart';
 import '../widgets/stat_widgets.dart';
 

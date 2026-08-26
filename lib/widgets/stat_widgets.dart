@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../model/goal.dart';
-import '../theme/app-theme.dart';
+import '../theme/app_theme.dart';
 
 /// Small metric card — "Current Streak: 14 days", "Total Habits: 128".
 /// Seen on both the Stats screen (top row) and the Profile screen.

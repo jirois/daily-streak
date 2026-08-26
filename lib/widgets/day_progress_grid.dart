@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../theme/app-theme.dart';
+import '../theme/app_theme.dart';
 
 /// The full 10x10 "100-Day Goal Tracker" grid from the Stats screen.
 ///
